@@ -1,0 +1,20 @@
+[
+    {
+        "name": "anu",
+        "topic": "Artificial Intelligence",
+        "score": 1,
+        "total": 5
+    },
+    {
+        "name": "Tara",
+        "topic": "Artificial Intelligence",
+        "score": 4,
+        "total": 5
+    },
+    {
+        "name": "Riya",
+        "topic": "Artificial Intelligence",
+        "score": 4,
+        "total": 5
+    }
+]

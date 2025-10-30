@@ -1,0 +1,68 @@
+[
+    {
+        "topic": "Artificial Intelligence",
+        "question": "What is the full form of \u201cAI\u201d?",
+        "options": {
+            "A": "Artificial Intelligent",
+            "B": "Artificial Intelligence  ",
+            "C": "Artificially Intelligence",
+            "D": "Advanced Intelligence"
+        },
+        "answer": "B"
+    },
+    {
+        "topic": "Artificial Intelligence",
+        "question": "2. What is Artificial Intelligence?",
+        "options": {
+            "A": "Artificial Intelligence is a field that aims to make humans more intelligent ",
+            "B": "Artificial Intelligence is a field that aims to improve the security ",
+            "C": "Artificial Intelligence is a field that aims to develop intelligent machines ",
+            "D": "Artificial Intelligence is a field that aims to mine the data"
+        },
+        "answer": "C"
+    },
+    {
+        "topic": "Artificial Intelligence",
+        "question": "Which of the following is the branch of Artificial Intelligence?",
+        "options": {
+            "A": "Machine Learning ",
+            "B": "Cyber forensics ",
+            "C": "Full-Stack Developer ",
+            "D": "Network Design"
+        },
+        "answer": "A"
+    },
+    {
+        "topic": "Artificial Intelligence",
+        "question": "What is the goal of Artificial Intelligence?",
+        "options": {
+            "A": "To solve artificial problems ",
+            "B": "To extract scientific causes ",
+            "C": "To explain various sorts of intelligence ",
+            "D": "To solve real-world problems"
+        },
+        "answer": "C"
+    },
+    {
+        "topic": "Artificial Intelligence",
+        "question": "Who is the inventor of Artificial Intelligence?",
+        "options": {
+            "A": "Geoffrey Hinton",
+            "B": "Andrew Ng ",
+            "C": "John McCarthy ",
+            "D": "J\u00fcrgen Schmidhuber"
+        },
+        "answer": "C"
+    },
+    {
+        "topic": "computer network",
+        "question": "what is OSI? (computer network)",
+        "options": {
+            "A": "optical service implementation  ",
+            "B": "open service Internet  ",
+            "C": "open system interconnection  ",
+            "D": "operating system interface"
+        },
+        "answer": "C"
+    }
+]
